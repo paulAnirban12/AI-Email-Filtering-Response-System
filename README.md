@@ -2,8 +2,11 @@ AI-Based Email Filtering and Response System
 A hybrid Machine Learning and Generative AI prototype for smarter email management.
 
 Course: COMP 5112 — Research Methodology in Computer Science
+
 Institution: Lakehead University
+
 Developed by: Priyanka Rajpal and Anirban Paul
+
 Project overview
 This project combines traditional machine learning with pretrained language models to:
 - Detect spam before further processing.

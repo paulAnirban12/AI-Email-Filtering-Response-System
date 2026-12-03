@@ -1,0 +1,24 @@
+# Data processing
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+
+# Dataset loading
+datasets
+
+# Visualization
+matplotlib
+
+# Generative AI
+transformers
+torch
+accelerate
+sentencepiece
+
+# User Interface
+gradio
+
+# Jupyter notebook
+ipython

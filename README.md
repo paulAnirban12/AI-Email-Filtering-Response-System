@@ -285,3 +285,14 @@ The system is intended as an academic research prototype, with human review rema
 ---
 
 **Developed for COMP 5112 — Research Methodology in Computer Science, Lakehead University.**
+
+
+## Application Screenshots
+
+### Legitimate Email Processing
+
+![Legitimate Email Demonstration](assets/Legitimate.png)
+
+### Spam Detection
+
+![Spam Detection Demonstration](assets/Spam.png)

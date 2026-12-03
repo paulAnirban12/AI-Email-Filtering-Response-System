@@ -5,7 +5,7 @@ Course: COMP 5112 — Research Methodology in Computer Science
 
 Institution: Lakehead University
 
-Developed by: Priyanka Rajpal and Anirban Paul
+Developed by: Anirban Paul and Priyanka Rajpal
 
 Project overview
 This project combines traditional machine learning with pretrained language models to:

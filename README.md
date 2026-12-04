@@ -204,7 +204,7 @@ Ai-Email-Filtering-Response-System/
 |   |-- AI_Email_Filtering_Response_System.ipynb
 |
 |-- paper/
-|   |-- main.pdf
+|   |-- AI_Based_Email_Filtering_and_Response_System_Research_Paper.pdf
 |
 |-- presentation/
 |   |-- Final_Presentation.pptx
@@ -264,7 +264,7 @@ Future development may include:
 
 The repository is intended to include the following academic deliverables:
 
-**Research Paper:** `paper/main.pdf`
+**Research Paper:** `paper/AI_Based_Email_Filtering_and_Response_System_Research_Paper.pdf`
 
 **Presentation:** `presentation/Final_Presentation.pptx`
 
